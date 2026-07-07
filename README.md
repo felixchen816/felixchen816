@@ -4,7 +4,7 @@ Incoming UCSD Applied Math student interested in quantitative research, data sys
 
 Currently building:
 
-- **RiskLens**: a Python toolkit for portfolio risk analytics
+- **[RiskLens](https://github.com/felixchen816/risklens)**: a Python toolkit for portfolio risk analytics
 - **BacktestForge**: an event-driven backtesting framework, planned next
 
 Learning:
