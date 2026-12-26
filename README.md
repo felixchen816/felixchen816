@@ -1,17 +1,8 @@
-# Hi, I'm Felix Chen
+# Hi, I’m Felix Chen
 
-Incoming UCSD Applied Math student interested in quantitative research, data systems, and software engineering.
+I study Applied Mathematics at UC San Diego. I’m interested in logistics, operations research, and how to explain a model’s recommendation to the person making the decision.
 
-Currently building:
+## Projects
 
-- **[RiskLens](https://github.com/felixchen816/risklens)**: a Python toolkit for portfolio risk analytics
-- **BacktestForge**: an event-driven backtesting framework, planned next
-
-Learning:
-
-- Python, pandas, numpy, and scipy
-- SQL and data pipelines
-- C++ fundamentals
-- Data structures and algorithms
-
-I care about building small, tested projects that are useful, explainable, and honest about their limitations.
+- [**Scale & Service**](https://github.com/felixchen816/scale-and-service) — Audit shipment delays and freight costs in historical USAID records, or simulate how production timing affects pickup options.
+- [**Foundational Search Engine**](https://github.com/felixchen816/foundational-search-engine) — Search local files and see how synonym expansion changes which documents rank first.
